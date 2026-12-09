@@ -1,0 +1,23 @@
+/* Design tokens. Light theme is the default; [data-theme="dark"] overrides the colours. */
+:root {
+  --bg: #f3f6fb; --bg2: #e9f0fb; --card: #ffffff; --card2: #fbfcff; --input: #f7f9fc;
+  --ink: #0f1b2d; --mu: #5b6b82;
+  --ln: rgba(15, 23, 42, .1); --tint: rgba(15, 23, 42, .05); --tint2: rgba(15, 23, 42, .09);
+  --brand: #1d4ed8; --brand2: #2563eb; --sky: #38bdf8;
+  --ok: #16a34a; --wn: #b45309; --in: #0e7490; --bad: #dc2626; --grey: #64748b;
+  --shadow: 0 1px 2px rgba(15, 23, 42, .05), 0 10px 30px rgba(15, 23, 42, .07);
+  --shadow-lg: 0 30px 80px rgba(15, 23, 42, .22);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --nav-h: 76px; --r: 20px; --r-lg: 28px;
+  color-scheme: light;
+}
+[data-theme='dark'] {
+  --bg: #0d1014; --bg2: #12161d; --card: #151a21; --card2: #1a2029; --input: #0f1318;
+  --ink: #eef1f5; --mu: #98a2b3;
+  --ln: rgba(255, 255, 255, .09); --tint: rgba(255, 255, 255, .06); --tint2: rgba(255, 255, 255, .1);
+  --brand: #2563eb; --brand2: #3b82f6;
+  --ok: #22c58b; --wn: #fbbf24; --in: #22d3ee; --bad: #f87171; --grey: #94a3b8;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 30px rgba(0, 0, 0, .35);
+  --shadow-lg: 0 30px 80px rgba(0, 0, 0, .6);
+  color-scheme: dark;
+}
