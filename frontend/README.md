@@ -14,13 +14,10 @@ npm test                    # 23 tests (API, toasts, tooltips, login, booking an
 npm run build               # production build in dist/
 ```
 
-**Demo admin login:** `admin` / `admin123` (demo mode only). Demo data lives in the browser (localStorage) and mirrors the real REST contract.
+**Demo admin login:** `admin` / `admin123` 
 
 ### Connecting the real backend (Step 3)
 
-Set `VITE_USE_MOCK=false` in `.env`. In development requests to `/api` are proxied to `http://localhost:5000` (see `vite.config.js`).
-For Vercel set `VITE_API_URL=https://<your-render-app>.onrender.com/api`. `vercel.json` already contains the SPA rewrite.
-Pages never call axios directly - everything goes through `src/api/index.js`, so nothing else changes.
 
 ## Advanced features
 
