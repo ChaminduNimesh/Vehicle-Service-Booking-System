@@ -1,6 +1,6 @@
 /**
- * Demo backend that lives in the browser (localStorage). It mirrors the REST contract in
- * backend/README.md, so switching to the real API only needs VITE_USE_MOCK=false.
+ * TEST-ONLY stand-in for the real API. The automated UI tests swap it in for src/api/index.js (see setup.js),
+ * so tests never need a database. The real app never imports this file.
  */
 import { addDaysISO } from '../utils/format.js';
 

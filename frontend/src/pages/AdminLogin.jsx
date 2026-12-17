@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
-import { isMock } from '../api/index.js';
 import { useAuth } from '../context/AuthContext.jsx';
 import { useToast } from '../context/ToastContext.jsx';
 import Button from '../components/Button.jsx';
@@ -64,7 +63,6 @@ export default function AdminLogin() {
           <Input label="Username" value={form.username} onChange={(e) => set('username', e.target.value)} error={errors.username} autoComplete="username" autoFocus />
           <PasswordInput label="Password" value={form.password} onChange={(e) => set('password', e.target.value)} error={errors.password} autoComplete="current-password" />
           <Button type="submit" size="lg" loading={loading} className="block shine">Sign in</Button>
-          {isMock && <p className="demo-hint"><Icon name="info" size={15} /> Demo mode: use <b>admin</b> / <b>admin123</b></p>}
           <Link to="/" className="mu back-link center">← Back to website</Link>
         </form>
       </div>

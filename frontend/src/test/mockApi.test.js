@@ -1,4 +1,4 @@
-import { authApi, bookingsApi, servicesApi } from './mock.js';
+import { authApi, bookingsApi, servicesApi } from './mockApi.js';
 import { addDaysISO } from '../utils/format.js';
 
 const payload = (over = {}) => ({ customerName: 'Test User', phone: '077 000 0000', vehicleNumber: 'TST-0001', serviceType: 'Oil Change', date: addDaysISO(40), time: '10:30', ...over });
