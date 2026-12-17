@@ -16,7 +16,7 @@ npm run build               # production build in dist/
 
 **Demo admin login:** `admin` / `admin123` 
 
-### Connecting the real backend (Step 3)
+
 
 
 ## Advanced features
