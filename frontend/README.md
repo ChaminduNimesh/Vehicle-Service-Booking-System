@@ -50,7 +50,3 @@ frontend/
     └── main.jsx          providers + entry
 ```
 
-## Notes
-
-* Photos in `public/images` come from two MIT-licensed GitHub templates. The licence covers the template code; the photo licences are not stated, so replace them with photos you own before going public.
-* The tracking page looks bookings up by reference (for example `BK-4821`). See `backend/README.md` for the small API additions that make this work with MongoDB ids.
