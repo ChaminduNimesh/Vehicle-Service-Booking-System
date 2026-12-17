@@ -25,6 +25,14 @@ frontend/
     ├── App.jsx           routes (lazy loaded)
     └── main.jsx          providers + entry
 ```
-
+```
+backend/
+├── config/        db connection (MongoDB Atlas / local), env loading
+├── controllers/   authController, bookingController, serviceController
+├── middleware/    auth (JWT verify), error handler, validation
+├── models/        User, Booking, ServiceCategory
+├── routes/        authRoutes, bookingRoutes, serviceRoutes
+└── server.js      Express app entry
+```
 
 
